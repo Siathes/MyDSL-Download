@@ -1,124 +1,133 @@
 <div align="center">
 
-# MyDSL
+<img src="images/realm.png" width="100%" alt="MyDSL — a blue dragon across the valley from a moonlit citadel">
+<img src="images/tagline.svg" width="100%" alt="See the realm. Read the story.">
 
-**See the realm. Read the story.**
+A player-made interface for [Dark & Shattered Lands](https://www.dsl-mud.org/) in [Mudlet](https://www.mudlet.org/).  
+Keep the game’s text at the center of your screen.
 
-An interface for the text game [Dark & Shattered Lands](https://www.dsl-mud.org/), made for the free game client [Mudlet](https://www.mudlet.org/).
+<a href="#install-mydsl"><img src="images/install.svg" width="28%" alt="Install guide"></a>　<a href="https://github.com/Siathes/MyDSL-Download/releases/latest"><img src="images/download.svg" width="28%" alt="Download"></a>　<a href="https://github.com/Siathes/MyDSL-Download/issues"><img src="images/issues.svg" width="28%" alt="Report an issue"></a>
 
-**[Install](#install)** · **[What it shows](#what-it-shows)** · **[What it sends for you](#what-it-sends-for-you)** · **[Report a problem](https://github.com/Siathes/MyDSL-Download/issues)**
+**Alpha 1.1.0** · Played on Linux with Mudlet 5.1 · Windows and macOS untested  
+Made for testers: things will change and some will break.
 
-![MyDSL: your character, a fight, the chat, the map and your surroundings around the game's own text](images/main.jpg)
+<a href="images/dsl-text.svg"><img src="images/dsl-text.svg" width="49%" alt="DSL in text only. The room, exits, conversation and attacks scroll by together."></a> <a href="images/main.jpg"><img src="images/with-mydsl.svg" width="49%" alt="The same forest encounter with MyDSL. The game text stays in the middle, surrounded by combat, group, chat and map panels."></a>
 
-*The pictures show made-up characters and fights.*
+**Same encounter. Same game.** When the fight scrolls by, your exits, party health and last round stay in view.
+
+<sub>Fictional encounter · Text view recreated from the demo · Open either image to enlarge</sub>
 
 </div>
 
-> [!WARNING]
-> **This is an alpha, version 1.1.0, for testers.** Things will change and some will break. It is played by its maker on Linux with Mudlet 5.1. **Windows and macOS are not tested yet:** if you try it there, please tell us how it went.
+<a name="install-mydsl"></a>
 
-## What it shows
+<img src="images/begin.svg" width="100%" alt="Install MyDSL">
 
-The game's text stays in the middle. Around it stands what you would otherwise have to remember or scroll for.
+Open your Dark & Shattered Lands profile in Mudlet. If you already use scripts, make a backup first with **Copy** in Mudlet’s start window.
+
+Paste this line into Mudlet’s input bar and press **Enter**.
+
+```lua
+lua installPackage("https://github.com/Siathes/MyDSL-Download/releases/latest/download/MyDSL_Full.mpackage")
+```
+
+Wait for the top buttons to appear, then log in. On the welcome screen, choose **I am new here** for a guided start, **I know this realm** to open the main views, or **Let me choose** to pick your own. Type `mydsl start` to revisit that choice.
+
+**Optional artwork and sound** · For room pictures, chat and History tab pictures, and sounds, enter `mydsl assets fetch all`. The extra download is about 250 MB.
+
+### What MyDSL sends to the game
+
+At login, MyDSL requests information such as the time and weather. AutoWhere normally sends `where` every 20 seconds, or every 5 seconds near an enemy or a player at war with you. It pauses while you’re fighting, sleeping, blind or AFK.
+
+- `autowhere off` stops the current polling. Check **Settings → AutoWhere** for timing and alerts.
+- `mydsl reactions` lets you review actions such as eating, drinking, recasting and looting. These actions are disabled by default for new players.
+- `mydsl debug sent on` shows the commands MyDSL sends. Use `mydsl debug sent off` to hide them again.
+
+**Stay at the keyboard while playing.** DSL forbids unattended play and using automation to stay online. See `help rules` and `help scripting` in game. MyDSL keeps your settings, notes, logs and map on your computer.
+
+<a name="tour"></a>
+
+<img src="images/tour.svg" width="100%" alt="Take a tour">
 
 <table>
 <tr>
 <td width="50%" valign="top">
-
-### Fights
-Your opponent's condition, what hits you and what you hit, round by round. Past fights are kept, so you can compare.
-
-<img src="images/combat.jpg" alt="The fight panel: a grizzly bear with big nasty wounds, the rounds and the blows" width="400">
-
+<h3>Find your way</h3>
+<p>The map learns as you walk. Open <strong>Where to?</strong> to walk to a trainer, healer or bank using known routes.</p>
+<a href="images/map.jpg"><img src="images/map.jpg" width="400" alt="Map of Althainia City with the Where to? destinations open"></a>
 </td>
 <td width="50%" valign="top">
-
-### Where you are
-Who and what is here, who is near, what your last scan saw, the exits, and a picture of the place.
-
-<img src="images/surroundings.jpg" alt="The surroundings panel: a forest trail, creatures as cards, players near you" width="400">
-
+<h3>Learn the game</h3>
+<p>The Guide follows character creation and the Academy, room by room. Open <strong>All lessons</strong> to revisit a step.</p>
+<a href="images/guide.jpg"><img src="images/guide.jpg" width="400" alt="The Academy lesson explaining training, practice and improvement"></a>
 </td>
 </tr>
 <tr>
-<td valign="top">
-
-### The map
-It follows you and learns as you walk. A starter map with the school, the kingdoms and the roads is included. *Where to?* walks you to a healer, a bank or a trainer. Eight looks, flat or in 3D.
-
-<img src="images/map.jpg" alt="The map as a sand table with the card Where to?" width="400">
-
+<td width="50%" valign="top">
+<h3>Read the fight</h3>
+<p>See who hit whom, roughly how much damage landed and how your opponent is holding up. Compare rounds after the fight.</p>
+<a href="images/combat.jpg"><img src="images/combat.jpg" width="400" alt="Round nine against a grizzly bear with damage and hit rate"></a>
 </td>
-<td valign="top">
-
-### A guide for new players
-It walks you through the creation of a character and the school, one room at a time. You know the game? One click on *No guide* and it is gone.
-
-<img src="images/guide.jpg" alt="The guide in the school: train and practice" width="400">
-
+<td width="50%" valign="top">
+<h3>Look around</h3>
+<p>See exits, creatures and items in the room. Separate lists show nearby players and what your last scan picked up.</p>
+<a href="images/surroundings.jpg"><img src="images/surroundings.jpg" width="400" alt="A forest trail with exits, creatures, nearby players and scan results"></a>
 </td>
 </tr>
 </table>
 
-### The Coliseum
-Matches of the Gladiator League from the stands: room by room, with the health of both fighters, the talk around you and a report at the end. Matches are kept, so you can watch them again.
+<a name="coliseum"></a>
 
-<div align="center"><img src="images/coliseum.jpg" alt="The Coliseum view: two fighters, five rooms, the stands" width="820"></div>
+<img src="images/arena.svg" width="100%" alt="Watch from the Coliseum stands">
 
-**And also:** your spells and how long they last, your group with buttons, chat in tabs, messages that wait until you answer, inventory and equipment, the time and the weather of the realm, creatures and items you have learned about, sounds, themes and colours. The parts can be moved, resized or switched off.
+Follow a Gladiator League match across five rooms. Track both fighters, read the crowd’s reactions and revisit the match afterward.
 
-## Install
+[![The Coliseum showing two fighters at the South wall, the round timeline and the stands](images/coliseum-frame.svg)](images/coliseum.jpg)
 
-1. Open Mudlet with your Dark & Shattered Lands profile. If you already use other scripts, make a copy of the profile first (Mudlet's start window, button *Copy*).
-2. Copy this line into the input line at the bottom and press Enter:
+### Make the layout yours
 
-```
-lua installPackage("https://github.com/Siathes/MyDSL-Download/releases/latest/download/MyDSL_Full.mpackage")
-```
+Move, resize or hide panels. Keep an eye on spell timers, follow your group, or give chat more room. Here are three useful commands to try between adventures.
 
-3. Wait a few seconds until the buttons appear at the top, then log in. In a new profile MyDSL asks how you want to begin: *I am new*, *I know the game* or *Let me choose*.
-4. Room pictures and sounds are extra (about 250 MB). When you want them:
+- `mydsl repository open` — Look up items, creatures, players and areas. Notes on these records are shared across characters in the same profile.
+- `mydsl motd edit` — Leave your current character a reminder for next login.
+- `mydsl help` — Browse the controls and commands.
 
-```
-mydsl assets fetch all
-```
+<a name="update"></a>
 
-## What it sends for you
+<img src="images/manage.svg" width="100%" alt="Update or remove">
 
-You should know what a tool does with your character, so here it is openly.
+<details>
+<summary><strong>Update to the latest release</strong></summary>
 
-- **At a login** it asks the game for a few things once, such as the time and the weather.
-- **While you play** it asks `where` every 20 seconds, more often while an enemy is near, so the map and the panels can show who is around you. `autowhere off` stops it.
-- **Commands that act for you** (eat, drink, cast again, loot) are **off** for a new player. You switch on what you want: `mydsl reactions`.
-- `mydsl debug sent on` shows the commands MyDSL itself sends.
+Wait until you’re out of combat. Run the first line, wait three seconds, then run the second. Your settings, notes and map stay in the profile.
 
-**Please use it only while you are at the keyboard.** The rules of the game forbid playing or staying online unattended (`help rules`, `help scripting`).
-
-Your settings, notes, logs and map stay on your own computer.
-
-## Update
-
-Two lines. Wait three seconds between them, and do not do it in a fight. Your settings, notes and map stay.
-
-```
-lua uninstallPackage("MyDSL_Full")
-```
-```
-lua installPackage("https://github.com/Siathes/MyDSL-Download/releases/latest/download/MyDSL_Full.mpackage")
-```
-
-## Remove
-
-```
+```lua
 lua uninstallPackage("MyDSL_Full")
 ```
 
-Then close the profile and open it again. Your settings and your map stay in the profile's folder, in case you come back.
+```lua
+lua installPackage("https://github.com/Siathes/MyDSL-Download/releases/latest/download/MyDSL_Full.mpackage")
+```
 
-## Testers: what helps most
+</details>
 
-[Open an issue](https://github.com/Siathes/MyDSL-Download/issues) and say what you did, what you expected and what happened. A picture helps a lot. Please add your system (Windows, macOS, Linux) and your Mudlet version. **Look at the picture first:** no passwords, no private tells.
+<details>
+<summary><strong>Remove MyDSL</strong></summary>
 
-## Licence
+```lua
+lua uninstallPackage("MyDSL_Full")
+```
 
-Free for noncommercial use: [PolyForm Noncommercial 1.0.0](LICENSE.md). Dark & Shattered Lands and its world belong to its makers. MyDSL is made by a player and is not an official part of the game.
+Close the profile and reopen it. Your settings and map remain in the profile folder.
+
+</details>
+
+<a name="feedback"></a>
+
+<img src="images/test.svg" width="100%" alt="Help test MyDSL">
+
+[Open an issue](https://github.com/Siathes/MyDSL-Download/issues) with your operating system, Mudlet version, what you tried, what you expected and what happened. If you attach a screenshot, check it for passwords, account details and private conversations first.
+
+---
+
+MyDSL is an unofficial player project. Dark & Shattered Lands and its world belong to their creators. Free for noncommercial use under the [PolyForm Noncommercial 1.0.0 licence](LICENSE.md).
