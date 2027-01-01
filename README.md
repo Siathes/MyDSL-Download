@@ -8,7 +8,7 @@ Keep the game’s text at the center of your screen.
 
 <a href="#install-mydsl"><img src="images/install.svg" width="28%" alt="Install guide"></a>　<a href="https://github.com/Siathes/MyDSL-Download/releases/latest"><img src="images/download.svg" width="28%" alt="Download"></a>　<a href="https://github.com/Siathes/MyDSL-Download/issues"><img src="images/issues.svg" width="28%" alt="Report an issue"></a>
 
-**Alpha 1.1.2** · Played on Linux with Mudlet 5.1 · Windows and macOS untested  
+**Alpha 1.1.3** · Played on Linux with Mudlet 5.1 · Windows and macOS untested  
 Made for testers: things will change and some will break.
 
 <a href="images/dsl-text.svg"><img src="images/dsl-text.svg" width="49%" alt="DSL in text only. The room, exits, conversation and attacks scroll by together."></a> <a href="images/main.jpg"><img src="images/with-mydsl.svg" width="49%" alt="The same forest encounter with MyDSL. The game text stays in the middle, surrounded by combat, group, chat and map panels."></a>
@@ -43,6 +43,7 @@ At login, MyDSL requests information such as the time and weather. AutoWhere nor
 
 - `autowhere off` stops it, and it stays off at your next login. Check **Settings → AutoWhere** for timing and alerts.
 - `mydsl reactions` lets you review actions such as eating, drinking, recasting and looting. These actions are disabled by default for new players.
+- **Chants in the Coliseum** are off until you click **Join in** on another player’s chant or type `mydsl arena chants on`. In a chant you joined, MyDSL yells your answer at the right moment, at most twice. `mydsl arena chants off` switches them off again.
 - `mydsl debug sent on` shows the commands MyDSL sends. Use `mydsl debug sent off` to hide them again.
 
 **Stay at the keyboard while playing.** DSL forbids unattended play and using automation to stay online. See `help rules` and `help scripting` in game. MyDSL keeps your settings, notes, logs and map on your computer.
@@ -82,15 +83,16 @@ At login, MyDSL requests information such as the time and weather. AutoWhere nor
 
 <img src="images/arena.svg" width="100%" alt="Watch from the Coliseum stands">
 
-Follow a Gladiator League match across five rooms. Track both fighters, read the crowd’s reactions and revisit the match afterward.
+Follow a Gladiator League match across five rooms. Track both fighters, read the crowd’s reactions and revisit the match afterward. Cheer or boo from the emote bar while the main window stays quiet.
 
 [![The Coliseum showing two fighters at the South wall, the round timeline and the stands](images/coliseum-frame.svg)](images/coliseum.jpg)
 
 ### Make the layout yours
 
-Move, resize or hide panels. Keep an eye on spell timers, follow your group, or give chat more room. Here are three useful commands to try between adventures.
+Move, resize or hide panels. Keep an eye on spell timers, follow your group, or give chat more room. Here are four useful commands to try between adventures.
 
 - `mydsl repository open` — Look up items, creatures, players and areas. Notes on these records are shared across characters in the same profile.
+- `mydsl calm on` — Mostly text: the game on black with the map, the room and the chat. `mydsl calm off` brings your windows back.
 - `mydsl motd edit` — Leave your current character a reminder for next login.
 - `mydsl help` — Browse the controls and commands.
 
