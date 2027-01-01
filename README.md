@@ -8,7 +8,7 @@ Keep the game’s text at the center of your screen.
 
 <a href="#install-mydsl"><img src="images/install.svg" width="28%" alt="Install guide"></a>　<a href="https://github.com/Siathes/MyDSL-Download/releases/latest"><img src="images/download.svg" width="28%" alt="Download"></a>　<a href="https://github.com/Siathes/MyDSL-Download/issues"><img src="images/issues.svg" width="28%" alt="Report an issue"></a>
 
-**Alpha 1.1.0** · Played on Linux with Mudlet 5.1 · Windows and macOS untested  
+**Alpha 1.1.1** · Played on Linux with Mudlet 5.1 · Windows and macOS untested  
 Made for testers: things will change and some will break.
 
 <a href="images/dsl-text.svg"><img src="images/dsl-text.svg" width="49%" alt="DSL in text only. The room, exits, conversation and attacks scroll by together."></a> <a href="images/main.jpg"><img src="images/with-mydsl.svg" width="49%" alt="The same forest encounter with MyDSL. The game text stays in the middle, surrounded by combat, group, chat and map panels."></a>
@@ -33,13 +33,15 @@ lua installPackage("https://github.com/Siathes/MyDSL-Download/releases/latest/do
 
 Wait for the top buttons to appear, then log in. On the welcome screen, choose **I am new here** for a guided start, **I know this realm** to open the main views, or **Let me choose** to pick your own. Type `mydsl start` to revisit that choice.
 
+**The map or the bars stay empty?** Type `mydsl setup apply`, then quit and log in again. **Too much at once?** `mydsl setup` lists every part, so you can switch off what you don't want.
+
 **Optional artwork and sound** · For room pictures, chat and History tab pictures, and sounds, enter `mydsl assets fetch all`. The extra download is about 250 MB.
 
 ### What MyDSL sends to the game
 
 At login, MyDSL requests information such as the time and weather. AutoWhere normally sends `where` every 20 seconds, or every 5 seconds near an enemy or a player at war with you. It pauses while you’re fighting, sleeping, blind or AFK.
 
-- `autowhere off` stops the current polling. Check **Settings → AutoWhere** for timing and alerts.
+- `autowhere off` stops it, and it stays off at your next login. Check **Settings → AutoWhere** for timing and alerts.
 - `mydsl reactions` lets you review actions such as eating, drinking, recasting and looting. These actions are disabled by default for new players.
 - `mydsl debug sent on` shows the commands MyDSL sends. Use `mydsl debug sent off` to hide them again.
 
