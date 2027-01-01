@@ -8,7 +8,7 @@ Keep the game’s text at the center of your screen.
 
 <a href="#install-mydsl"><img src="images/install.svg" width="28%" alt="Install guide"></a>　<a href="https://github.com/Siathes/MyDSL-Download/releases/latest"><img src="images/download.svg" width="28%" alt="Download"></a>　<a href="https://github.com/Siathes/MyDSL-Download/issues"><img src="images/issues.svg" width="28%" alt="Report an issue"></a>
 
-**Alpha 1.1.3** · Played on Linux with Mudlet 5.1 · Windows and macOS untested  
+**Alpha 1.1.4** · Played on Linux with Mudlet 5.1 · Windows and macOS untested  
 Made for testers: things will change and some will break.
 
 <a href="images/dsl-text.svg"><img src="images/dsl-text.svg" width="49%" alt="DSL in text only. The room, exits, conversation and attacks scroll by together."></a> <a href="images/main.jpg"><img src="images/with-mydsl.svg" width="49%" alt="The same forest encounter with MyDSL. The game text stays in the middle, surrounded by combat, group, chat and map panels."></a>
@@ -56,7 +56,7 @@ At login, MyDSL requests information such as the time and weather. AutoWhere nor
 <tr>
 <td width="50%" valign="top">
 <h3>Find your way</h3>
-<p>The map learns as you walk. Open <strong>Where to?</strong> to walk to a trainer, healer or bank using known routes.</p>
+<p>The map learns as you walk. Open <strong>Where to?</strong> to walk to a trainer, healer, bank, vault or the right armor shop using known routes. The three lines under the map open the <strong>Map tools</strong>: marks for a room, the pace, your routes. Shops, guilds, inns, banks, healers and dangers carry a sign.</p>
 <a href="images/map.jpg"><img src="images/map.jpg" width="400" alt="Map of Althainia City with the Where to? destinations open"></a>
 </td>
 <td width="50%" valign="top">
@@ -91,7 +91,8 @@ Follow a Gladiator League match across five rooms. Track both fighters, read the
 
 Move, resize or hide panels. Keep an eye on spell timers, follow your group, or give chat more room. Here are four useful commands to try between adventures.
 
-- `mydsl repository open` — Look up items, creatures, players and areas. Notes on these records are shared across characters in the same profile.
+- `mydsl repository open` — Look up items, creatures, players, areas, shops and abilities, with pictures. One leads to the other: an item to the shop that sells it, the shop to its city. Notes on these records are shared across characters in the same profile.
+- `mydsl shops` — What the shops sell, where and for how much. It fills itself when you type `list` in a shop, and `mydsl shops walk` reads a whole city. Search for a thing to see who sells it cheapest.
 - `mydsl calm on` — Mostly text: the game on black with the map, the room and the chat. `mydsl calm off` brings your windows back.
 - `mydsl motd edit` — Leave your current character a reminder for next login.
 - `mydsl help` — Browse the controls and commands.

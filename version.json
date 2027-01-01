@@ -1,12 +1,12 @@
 {
-  "version": "1.1.3",
-  "size": 17188119,
-  "sha256": "348abda1c550514ef6e1a40a27ca155fe1a5e49773983695112e984dfa62c48b",
+  "version": "1.1.4",
+  "size": 18349003,
+  "sha256": "4788c6e24e4dc13091a2e946bb38917fa0899f4f213ee96c39049a272a8bfb60",
   "news": [
-    "Mostly text: the game on black with the map, the room and the chat; one word, and one word back: mydsl calm on",
-    "Coliseum: the main window is quiet while you watch a live match; talk and what happens to you stay",
-    "Coliseum: an emote bar under the chat: cheer, applaud, boo and your own",
-    "Coliseum: chants together, off at first; and the arena as banners: a match begins soon, who fights, who won",
-    "Room pictures: a steady frame, a picture of the ground for every other room, and the time of day and the weather over them"
+    "Shops: MyDSL keeps what every shop sells and for how much, and walks past the shops of a city for you. Type: mydsl shops",
+    "The map shows signs for shops, guilds, inns, banks, healers and dangers, and merchant districts belong to their city",
+    "Creature cards say in whole words what it resists, what it is immune to and what it is weak against",
+    "Repository: items, shops, areas, creatures and abilities lead to each other, with pictures on the cards and in the Inventory",
+    "Ask for a picture of a person, creature or thing on its card: mydsl pic asked"
   ]
 }
