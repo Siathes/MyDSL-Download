@@ -8,7 +8,7 @@ Keep the game’s text at the center of your screen.
 
 <a href="#install-mydsl"><img src="images/install.svg" width="28%" alt="Install guide"></a>　<a href="https://github.com/Siathes/MyDSL-Download/releases/latest"><img src="images/download.svg" width="28%" alt="Download"></a>　<a href="https://github.com/Siathes/MyDSL-Download/issues"><img src="images/issues.svg" width="28%" alt="Report an issue"></a>
 
-**Alpha 1.1.1** · Played on Linux with Mudlet 5.1 · Windows and macOS untested  
+**Alpha 1.1.2** · Played on Linux with Mudlet 5.1 · Windows and macOS untested  
 Made for testers: things will change and some will break.
 
 <a href="images/dsl-text.svg"><img src="images/dsl-text.svg" width="49%" alt="DSL in text only. The room, exits, conversation and attacks scroll by together."></a> <a href="images/main.jpg"><img src="images/with-mydsl.svg" width="49%" alt="The same forest encounter with MyDSL. The game text stays in the middle, surrounded by combat, group, chat and map panels."></a>
@@ -101,7 +101,12 @@ Move, resize or hide panels. Keep an eye on spell timers, follow your group, or 
 <details>
 <summary><strong>Update to the latest release</strong></summary>
 
-Wait until you’re out of combat. Run the first line, wait three seconds, then run the second. Your settings, notes and map stay in the profile.
+**From version 1.1.2 on,** MyDSL looks for a new version once a day and asks you on a card: update now, later, or skip this one. It reads one small file on this page and sends nothing about you or your character. If the new version doesn’t start, the old one comes back by itself.
+
+- `mydsl update` — Look for a new version now.
+- `mydsl update ask`, `mydsl update auto`, `mydsl update off` — Ask, update by itself while you’re not connected, or never look.
+
+**By hand, or from 1.1.1 and older:** Wait until you’re out of combat. Run the first line, wait three seconds, then run the second. Your settings, notes and map stay in the profile.
 
 ```lua
 lua uninstallPackage("MyDSL_Full")

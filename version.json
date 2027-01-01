@@ -1,5 +1,10 @@
 {
-  "version": "1.1.1",
-  "size": 17511952,
-  "sha256": "b67b5e66cb791b11943ddd3126345640ad9b531cf19e54fc178a019f1c12b72f"
+  "version": "1.1.2",
+  "size": 17522035,
+  "sha256": "696f32767105069affda5a8bad476890f4680429921941a4c9d166b40c989d5c",
+  "news": [
+    "MyDSL tells you when there is a new version, and you decide: now, later or not this one",
+    "Coliseum: calmer rooms, all of them readable; click a room to open it and read back with the wheel",
+    "Coliseum: your own chat and your game stand at the right while you watch a match"
+  ]
 }
